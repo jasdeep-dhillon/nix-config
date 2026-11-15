@@ -368,6 +368,7 @@
         "run0-sudo-shim": "run0-sudo-shim",
         "sops-nix": "sops-nix",
         "wrapper-modules": "wrapper-modules",
+        "ytm": "ytm",
         "zen-browser": "zen-browser"
       }
     },
@@ -470,6 +471,26 @@
       "original": {
         "owner": "BirdeeHub",
         "repo": "nix-wrapper-modules",
+        "type": "github"
+      }
+    },
+    "ytm": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794704837,
+        "narHash": "sha256-2mr65yA4BuP42aU6O6bVe2YFBJoXKNIKE46zcupsxV8=",
+        "owner": "jasdeep-dhillon",
+        "repo": "ytm-rs",
+        "rev": "afb107642b5cbf6dd1cd00c43d293e3551f19922",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jasdeep-dhillon",
+        "repo": "ytm-rs",
         "type": "github"
       }
     },

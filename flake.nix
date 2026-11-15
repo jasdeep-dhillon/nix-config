@@ -62,6 +62,10 @@
     autolith = {
       url = "github:lambda-symbolics/autolith";
     };
+    ytm = {
+      url = "github:jasdeep-dhillon/ytm-rs";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

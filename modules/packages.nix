@@ -47,7 +47,13 @@
           })
           loupe
           unrar
-          pear-desktop
+          (self.inputs.ytm.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs {
+            postInstall = ''
+              install -Dm644 linux/ytm-rs.desktop $out/share/applications/ytm-rs.desktop
+              install -Dm644 assets/icon/variants/official.svg $out/share/icons/hicolor/256x256/apps/ytm-rs.svg
+              install -Dm644 LICENSE $out/share/licenses/ytm-rs/LICENSE
+            '';
+          })
           easyeffects
           pinta
           gnome-disk-utility

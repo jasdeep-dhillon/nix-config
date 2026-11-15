@@ -1,4 +1,4 @@
-{ ... }:
+{ inputs, ... }:
 {
   flake.nixosModules.niriStart =
     { pkgs, lib, ... }:
@@ -15,7 +15,7 @@
           ]
           [
             # (lib.getExe pkgs.runapp)
-            (lib.getExe pkgs.pear-desktop)
+            (lib.getExe inputs.ytm.packages.${pkgs.stdenv.hostPlatform.system}.default)
           ]
         ];
         # spawn-sh-at-startup = [

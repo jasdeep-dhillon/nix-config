@@ -45,8 +45,8 @@
             (lib.getExe pkgs.nirius)
             "focus-or-spawn"
             "--app-id"
-            "com.github.th_ch.youtube_music"
-            (lib.getExe pkgs.pear-desktop)
+            "ytm-rs"
+            (lib.getExe inputs.ytm.packages.${pkgs.stdenv.hostPlatform.system}.default)
           ];
         };
         "Mod+Shift+E" = _: {
