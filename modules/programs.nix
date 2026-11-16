@@ -178,7 +178,10 @@
           occivink.encode
         ];
       };
-      programs.blip.enable = true;
+      programs.blip = {
+        enable = true;
+        autostart.enable = false;
+      };
       home.packages = [ self.packages.${pkgs.stdenv.hostPlatform.system}.tern ];
     };
 
