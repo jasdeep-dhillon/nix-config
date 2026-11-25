@@ -23,10 +23,14 @@
         "sd_mod"
       ];
       boot.initrd.kernelModules = [ ];
-      boot.extraModulePackages = with pkgs; [ linuxPackages_latest.acpi_call ];
+      boot.extraModulePackages = with pkgs; [
+        linuxPackages_latest.acpi_call
+        linuxPackages_latest.lenovo-legion-module
+      ];
       boot.kernelModules = lib.mkAfter [
         "kvm-amd"
         "acpi_call"
+        "lenovo-legion-module"
       ];
       fileSystems."/" = {
         device = "/dev/disk/by-uuid/5133c62f-9d54-49fd-9128-8558a789013a";
