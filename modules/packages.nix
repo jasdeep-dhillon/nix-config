@@ -41,10 +41,6 @@
           scrcpy
           qbittorrent
           telegram-desktop
-          (discord.override {
-            withVencord = true;
-            withOpenASAR = true;
-          })
           loupe
           unrar
           (self.inputs.ytm.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs {
