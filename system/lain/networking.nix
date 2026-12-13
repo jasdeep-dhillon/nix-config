@@ -9,14 +9,18 @@
     }:
     let
       caddyWithPlugin = pkgs.caddy.withPlugins {
-        plugins = [ "github.com/tailscale/caddy-tailscale@v0.0.0-20260106222316-bb080c4414ac" ];
-        hash = "sha256-dhw1ZS/SW7XeZHw4H7xgqGaZofsw6bEIxZE2fl6e9D0=";
+        plugins = [ "github.com/tailscale/caddy-tailscale@v0.0.0-20261209051128-6aee672bb174" ];
+        hash = "sha256-6v+y5qHPl2NYQlY+EIc9oiqhO3LujrQXXfMWjQT8GOk=";
       };
       caddyImage = pkgs.dockerTools.buildImage {
         name = "caddy-tailscale";
         tag = "latest";
-        copyToRoot = [ caddyWithPlugin ];
+        copyToRoot = [
+          caddyWithPlugin
+          pkgs.cacert
+        ];
         config = {
+          Env = [ "SSL_CERT_FILE=/etc/ssl/certs/ca-bundle.crt" ];
           Entrypoint = [
             "${caddyWithPlugin}/bin/caddy"
             "run"
