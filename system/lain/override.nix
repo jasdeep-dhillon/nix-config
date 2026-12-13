@@ -36,5 +36,6 @@
       services.upower.allowRiskyCriticalPowerAction = true;
       services.upower.criticalPowerAction = lib.mkForce "Ignore";
       powerManagement.enable = true;
+      users.users.${self.username}.uid = lib.mkForce 1001;
     };
 }
