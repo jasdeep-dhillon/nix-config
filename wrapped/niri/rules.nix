@@ -50,6 +50,22 @@
       }
       {
         matches = [
+          { app-id = "org.gnome.NautilusPreviewer"; }
+        ];
+        open-floating = true;
+        default-column-width = [
+          {
+            proportion = 0.5;
+          }
+        ];
+        default-window-height = [
+          {
+            proportion = 0.5;
+          }
+        ];
+      }
+      {
+        matches = [
           { app-id = "mpv"; }
         ];
         variable-refresh-rate = true;

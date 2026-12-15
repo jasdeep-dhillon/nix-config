@@ -53,12 +53,11 @@
           easyeffects
           pinta
           gnome-disk-utility
-          drawy
           imhex
+          papers
+          baobab
         ]
         ++ (with pkgs.kdePackages; [
-          okular
-          filelight
           kdenlive
         ]);
     };
