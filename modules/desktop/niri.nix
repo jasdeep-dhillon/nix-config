@@ -4,7 +4,7 @@
     { pkgs, ... }:
     {
       imports = with self.nixosModules; [
-        noctalia-greeter
+        sddm
         window-manager
         theme
       ];
