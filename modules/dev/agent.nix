@@ -1,4 +1,4 @@
-{ self, inputs, ... }:
+{ self, ... }:
 {
   flake.nixosModules.dev = {
     home-manager.users.${self.username} = {
@@ -12,8 +12,6 @@
     };
     home.packages = [
       pkgs.opencode-desktop
-      self.packages.${pkgs.stdenv.hostPlatform.system}.tern
-      inputs.autolith.packages.${pkgs.stdenv.hostPlatform.system}.autolith
     ];
   };
 }
