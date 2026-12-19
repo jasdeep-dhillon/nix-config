@@ -5,6 +5,18 @@
     {
       packages.niri = inputs.wrapper-modules.wrappers.niri.wrap {
         inherit pkgs;
+        package = pkgs.niri.overrideAttrs (oldAttrs: {
+          src = pkgs.fetchFromGitHub {
+            owner = "niri-wm";
+            repo = "niri";
+            rev = "5e10102d8fb6c0273ac4993cf025c094972d601e";
+            hash = "sha256-SuBL/9I0OG7dN4e88aXGN/vrXq1u9ndENz5Dd8d6alM=";
+          };
+          cargoHash = "sha256-Bnrp3LZgSRbouMzFXHMsuRGPwvlcsXouPcItq+BAuzM=";
+          env = oldAttrs.env // {
+            NIRI_BUILD_COMMIT = "5e10102d8fb6c0273ac4993cf025c094972d601e";
+          };
+        });
         runtimePkgs = with pkgs; [
           nirius
           xwayland-satellite
