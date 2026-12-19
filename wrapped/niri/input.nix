@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.nixosModules.niriInput = {
+  flake.nixosModules.niri-input = {
     settings.input = {
       workspace-auto-back-and-forth = { };
       focus-follows-mouse = { };

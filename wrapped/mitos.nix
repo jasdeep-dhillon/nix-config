@@ -1,6 +1,6 @@
 { self, inputs, ... }:
 {
-  flake.wrappersModules.mitos = inputs.wrapper-modules.lib.wrapModule (
+  flake.wrappers-modules.mitos = inputs.wrapper-modules.lib.wrapModule (
     {
       config,
       lib,
@@ -131,7 +131,7 @@
     }
   );
   perSystem = { pkgs, lib, ... }: {
-    packages.mitos = self.wrappersModules.mitos.wrap {
+    packages.mitos = self.wrappers-modules.mitos.wrap {
       inherit pkgs;
       package = inputs.mitos.packages.${pkgs.stdenv.hostPlatform.system}.default;
       runtimePkgs = with pkgs; [

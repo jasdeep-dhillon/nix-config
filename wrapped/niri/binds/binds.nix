@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.nixosModules.niriBinds = {
+  flake.nixosModules.niri-binds = {
     settings.binds = {
       "Mod+Shift+Slash" = {
         show-hotkey-overlay = { };
@@ -64,13 +64,15 @@
           '';
         };
       };
-      "Mod+Tab" = _: {
+      "Mod" = _: {
         props = {
           repeat = false;
           hotkey-overlay-title = "Toggle Overview";
         };
         content = {
-          toggle-overview = { };
+          release = {
+            toggle-overview = { };
+          };
         };
       };
       "Mod+Shift+Q" = {

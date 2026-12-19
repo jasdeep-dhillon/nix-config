@@ -1,6 +1,6 @@
 { inputs, ... }:
 {
-  flake.nixosModules.niriStart =
+  flake.nixosModules.niri-start =
     { pkgs, lib, ... }:
     {
       settings = {

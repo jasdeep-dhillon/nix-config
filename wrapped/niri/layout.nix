@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.nixosModules.niriLayout = {
+  flake.nixosModules.niri-layout = {
     settings.layout = {
       gaps = 4;
       always-center-single-column = { };

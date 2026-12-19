@@ -22,6 +22,14 @@
         enable = true;
         package = self.packages.${pkgs.stdenv.hostPlatform.system}.niri;
       };
+      programs.dux-shell = {
+        enable = true;
+        package = self.packages.${pkgs.stdenv.hostPlatform.system}.dux-shell;
+        excludePackages = [
+          pkgs.matugen
+          pkgs.cava
+        ];
+      };
 
       # Niri Nvidia rule
       environment.etc."nvidia/nvidia-application-profiles-rc.d/50-niri.json".text = ''
@@ -32,12 +40,12 @@
                 "feature": "procname",
                 "matches": "niri"
               },
-              "profile": "niri"
+              "profile": "Limit Free Buffer Pool On Wayland Compositors"
             }
           ],
           "profiles": [
             {
-              "name": "niri",
+              "name": "Limit Free Buffer Pool On Wayland Compositors",
               "settings": [
                 {
                   "key": "GLVidHeapReuseRatio",

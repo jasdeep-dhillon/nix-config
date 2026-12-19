@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.nixosModules.niriWorkspace = {
+  flake.nixosModules.niri-workspace = {
     settings.workspaces = {
       game = {
         open-on-output = "Lenovo Group Limited Y25g-30 #GjMYMxgwAAwA";
@@ -24,11 +24,13 @@
           { app-id = "steam_app_default"; }
         ];
         open-on-workspace = "game";
+        offscreen-fps = 30;
       }
       {
-        matches = [ { app-id = ''r#"^steam$"#''; } ];
+        matches = [ { app-id = "^steam$"; } ];
         open-fullscreen = false;
         open-focused = false;
+        grab-mouse-when-focused = false;
       }
 
       {

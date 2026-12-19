@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.nixosModules.niriOutputs = {
+  flake.nixosModules.niri-outputs = {
     settings.outputs = {
       "BOE 0x0A9B Unknown" = {
         # off = {};
@@ -12,11 +12,7 @@
             y = 0;
           };
         };
-        variable-refresh-rate = _: {
-          props = {
-            on-demand = true;
-          };
-        };
+        variable-refresh-rate = { };
       };
       "Lenovo Group Limited Y25g-30 #GjMYMxgwAAwA" = {
         # off = {};
@@ -28,11 +24,7 @@
             y = 120;
           };
         };
-        variable-refresh-rate = _: {
-          props = {
-            on-demand = true;
-          };
-        };
+        variable-refresh-rate = { };
         focus-at-startup = { };
 
       };

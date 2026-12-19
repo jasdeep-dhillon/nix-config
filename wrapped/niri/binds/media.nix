@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.nixosModules.niriMedia = {
+  flake.nixosModules.niri-media = {
     settings.binds = {
       XF86AudioRaiseVolume = _: {
         props.allow-when-locked = true;

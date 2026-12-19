@@ -1,7 +1,7 @@
 { self, ... }:
 
 {
-  flake.nixosModules.niriShell =
+  flake.nixosModules.noctalia =
     { pkgs, lib, ... }:
     let
       noctalia = lib.getExe self.packages.${pkgs.stdenv.hostPlatform.system}.noctalia;

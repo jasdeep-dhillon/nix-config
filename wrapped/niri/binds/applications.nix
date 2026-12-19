@@ -1,6 +1,6 @@
 { inputs, ... }:
 {
-  flake.nixosModules.niriApplications =
+  flake.nixosModules.niri-applications =
     { pkgs, lib, ... }:
     let
       helium = lib.getExe inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium-widevine-beta;

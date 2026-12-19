@@ -4,7 +4,7 @@
 
   options = {
     flake = inputs.flake-parts.lib.mkSubmoduleOptions {
-      wrappersModules = inputs.nixpkgs.lib.mkOption {
+      wrappers-modules = inputs.nixpkgs.lib.mkOption {
         default = { };
       };
       wallpaper = inputs.nixpkgs.lib.mkOption {

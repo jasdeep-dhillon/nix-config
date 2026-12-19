@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.nixosModules.niriWindows = {
+  flake.nixosModules.niri-windows = {
     settings.binds = {
       # Focus
       "Mod+H" = {

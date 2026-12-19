@@ -9,12 +9,12 @@
           src = pkgs.fetchFromGitHub {
             owner = "niri-wm";
             repo = "niri";
-            rev = "5e10102d8fb6c0273ac4993cf025c094972d601e";
+            rev = "5e10102";
             hash = "sha256-SuBL/9I0OG7dN4e88aXGN/vrXq1u9ndENz5Dd8d6alM=";
           };
           cargoHash = "sha256-Bnrp3LZgSRbouMzFXHMsuRGPwvlcsXouPcItq+BAuzM=";
           env = oldAttrs.env // {
-            NIRI_BUILD_COMMIT = "5e10102d8fb6c0273ac4993cf025c094972d601e";
+            NIRI_BUILD_COMMIT = "5e10102";
           };
         });
         runtimePkgs = with pkgs; [
@@ -24,19 +24,19 @@
           kdePackages.kirigami.unwrapped
         ];
         imports = with self.nixosModules; [
-          niriInput
-          niriLayout
-          niriOutputs
-          niriRules
-          niriWorkspace
+          niri-input
+          niri-layout
+          niri-outputs
+          niri-rules
+          niri-workspace
 
-          niriBinds
-          niriApplications
-          niriMedia
-          niriWindows
-          niriStart
+          niri-binds
+          niri-applications
+          niri-media
+          niri-windows
+          niri-start
 
-          niriShell
+          dux
         ];
         settings = {
           prefer-no-csd = { };
@@ -62,6 +62,12 @@
           screenshot-path = "~/Pictures/Screenshots/Screenshot_%Y-%m-%d_%H-%M-%S.png";
           animations = {
             slowdown = 0.5;
+          };
+
+          recent-windows = {
+            highlight = {
+              corner-radius = 16;
+            };
           };
         };
       };

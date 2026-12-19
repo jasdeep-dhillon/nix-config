@@ -9,7 +9,6 @@
         wl-clipboard
         hyprpicker
         runapp
-        quickshell
         nautilus
         nautilus-python
         file-roller

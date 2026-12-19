@@ -1,12 +1,15 @@
 { ... }:
 {
-  flake.nixosModules.niriRules = {
+  flake.nixosModules.niri-rules = {
     settings.window-rules = [
       {
         background-effect = {
           blur = true;
           xray = true;
         };
+      }
+      {
+        on-xdg-activate = "set-urgent";
       }
       {
         matches = [ { is-floating = true; } ];
@@ -162,6 +165,8 @@
       {
         geometry-corner-radius = 4;
         clip-to-geometry = true;
+        tiled-state = true;
+        draw-border-with-background = false;
       }
     ];
   };
