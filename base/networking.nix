@@ -5,5 +5,6 @@
     networking.firewall = {
       enable = true;
     };
+    services.firewalld.enable = true;
   };
 }
